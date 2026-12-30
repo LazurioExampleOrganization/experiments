@@ -5,6 +5,7 @@
 > závorkách (např. `[CENA PILOTU]`).
 
 Modul pro experiment specs, run logs, metriky, výsledky a stop/scale rozhodnutí.
+Každý experiment má jednoho člověka, který za něj odpovídá.
 
 Experiment je nejmenší bezpečný test, který může potvrdit nebo vyvrátit, že
 vybraný mechanismus umí vydělat peníze pro AgentMint.
