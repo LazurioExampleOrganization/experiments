@@ -1,1 +1,1 @@
-Zkušební obsah pro Schvalování: schválit
+Zkušební obsah pro Schvalování: nová verze
