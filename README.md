@@ -31,6 +31,8 @@ chosen mechanism can make money for Lazurio Example Organization.
 - `templates/`: repeatable forms for intake and run logs
 - `runs/`: run logs after an experiment starts
 
+A run log is written after the experiment ends, never while it runs.
+
 The agent may prepare materials, scoring, copy drafts and local assets.
 External actions, contacting people, spending money and working with client
 data require explicit human confirmation.
